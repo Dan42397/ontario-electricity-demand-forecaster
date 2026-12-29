@@ -4,10 +4,12 @@ version = "0.1.0"
 description = "Ontario electricity demand forecaster"
 readme = "README.md"
 authors = [
-    { name = "“Daniel”", email = "200134255+Dan42397@users.noreply.github.com" }
+    { name = "Daniel", email = "200134255+Dan42397@users.noreply.github.com" }
 ]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "python-dotenv>=1.2.5",
+]
 
 [project.scripts]
 demand-forecaster = "demand_forecaster:main"

@@ -1,7 +1,5 @@
-import demand_forecaster 
+import demand_forecaster
 
 
-def test_package(): 
-    assert (hasattr(demand_forecaster, "main"))
-
-
+def test_package():
+    assert hasattr(demand_forecaster, "main")

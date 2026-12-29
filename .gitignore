@@ -8,3 +8,9 @@ wheels/
 
 # Virtual environments
 .venv
+
+# macOS Folder 
+.DS_Store 
+
+# private info such as API keys 
+.env

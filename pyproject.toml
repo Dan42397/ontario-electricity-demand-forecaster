@@ -1,7 +1,7 @@
 [project]
 name = "demand-forecaster"
 version = "0.1.0"
-description = "Add your description here"
+description = "Ontario electricity demand forecaster"
 readme = "README.md"
 authors = [
     { name = "“Daniel”", email = "200134255+Dan42397@users.noreply.github.com" }
